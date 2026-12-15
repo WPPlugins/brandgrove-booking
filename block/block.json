@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "brandgrove/booking",
+  "version": "1.0.0",
+  "title": "BrandGrove Booking",
+  "category": "widgets",
+  "icon": "calendar-alt",
+  "description": "Let visitors book an appointment with your business.",
+  "keywords": [
+    "booking",
+    "appointment",
+    "calendar",
+    "schedule"
+  ],
+  "textdomain": "brandgrove-booking",
+  "attributes": {
+    "key": {
+      "type": "string",
+      "default": ""
+    },
+    "height": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  },
+  "editorScript": "file:./index.js"
+}

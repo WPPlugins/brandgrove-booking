@@ -1,0 +1,365 @@
+# Copyright (C) 2026 4 Paws Charitable Company LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BrandGrove Booking 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/brandgrove-booking\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T13:14:35+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: brandgrove-booking\n"
+
+#. Plugin Name of the plugin
+#: brandgrove-booking.php
+#: includes/class-brandgrove-booking-admin.php:59
+#: includes/class-brandgrove-booking-admin.php:388
+#: block/index.js:32
+msgid "BrandGrove Booking"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: brandgrove-booking.php
+msgid "https://brandgrove.net/"
+msgstr ""
+
+#. Description of the plugin
+#: brandgrove-booking.php
+msgid "Let visitors book appointments with your business right on your WordPress site. Connect your BrandGrove account, then add the \"BrandGrove Booking\" block, the [brandgrove_booking] shortcode, or a \"Book now\" button on WooCommerce products."
+msgstr ""
+
+#. Author of the plugin
+#: brandgrove-booking.php
+msgid "4 Paws Charitable Company LLC"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:51
+msgid "Settings"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:111
+msgid "That embed key does not look right. It starts with bgpk_ followed by 24 letters or numbers."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:133
+msgid "You do not have permission to manage BrandGrove Booking."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:194
+msgid "This connect link has expired. Please start again from Settings → BrandGrove Booking."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:282
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:285
+msgid "Complimentary (no charge)"
+msgstr ""
+
+#. translators: %s: date the free trial ends
+#: includes/class-brandgrove-booking-admin.php:292
+#, php-format
+msgid "Free trial, ends %s"
+msgstr ""
+
+#. translators: %s: date the free trial ends
+#: includes/class-brandgrove-booking-admin.php:292
+msgid "Free trial"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:294
+msgid "Active, cancels at the end of this period"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:294
+msgid "Active"
+msgstr ""
+
+#. translators: %s: date booking pauses if the payment is not fixed
+#: includes/class-brandgrove-booking-admin.php:299
+#, php-format
+msgid "Payment problem: fix it by %s to keep booking on"
+msgstr ""
+
+#. translators: %s: date booking pauses if the payment is not fixed
+#: includes/class-brandgrove-booking-admin.php:299
+msgid "Payment problem: update your card on BrandGrove"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:302
+msgid "Plan ended: booking is switched off"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:304
+msgid "No plan yet: choose one on BrandGrove (7-day free trial)"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:315
+msgid "Connected to BrandGrove. Your booking form is ready to add to any page."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:316
+msgid "Disconnected from BrandGrove. Booking forms on this site are hidden until you connect again."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:317
+msgid "Status updated."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:318
+msgid "Connecting was cancelled on BrandGrove. Nothing was changed."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:319
+msgid "That connect attempt expired or was started in another browser. Please press Connect again."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:320
+msgid "Could not finish connecting to BrandGrove."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:337
+msgid "Your BrandGrove account"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:339
+msgid "Connect this site to your BrandGrove business. You will sign in on BrandGrove (or create a free account there), choose your business, and come straight back here."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:340
+msgid "Plans and payments are handled on BrandGrove, never inside WordPress. New accounts start with a 7-day free trial."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:341
+msgid "Connect to BrandGrove"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:347
+msgid "Business"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:349
+msgid "Status"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:349
+msgid "If this keeps happening, press Reconnect."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:353
+msgid "Plan"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:355
+msgid "(test mode)"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:359
+msgid "Online booking"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:359
+msgid "On: visitors can book"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:359
+msgid "Not taking bookings yet: finish setup and choose a plan on BrandGrove"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:361
+msgid "This website"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:361
+msgid "Not on your allowed websites in BrandGrove, so the form may not appear here. Press Reconnect to add it."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:366
+msgid "Manage plan & billing on BrandGrove"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:369
+msgid "Services, hours & bookings"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:374
+msgid "Refresh status"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:375
+msgid "Reconnect"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:376
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:393
+msgid "Add booking to your site"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:394
+msgid "In the block editor, add the \"BrandGrove Booking\" block. In classic pages or widgets, use this shortcode:"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:401
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:402
+msgid "Embed key"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:404
+msgid "Set by your BrandGrove connection."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:404
+msgid "Only needed if you are not connecting: paste the public key from Website booking in BrandGrove."
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:405
+msgid "Booking host"
+msgstr ""
+
+#: includes/class-brandgrove-booking-admin.php:407
+msgid "Leave as is unless BrandGrove support asks you to change it."
+msgstr ""
+
+#: includes/class-brandgrove-booking-api.php:111
+#: includes/class-brandgrove-booking-api.php:210
+msgid "This site is not connected to BrandGrove."
+msgstr ""
+
+#: includes/class-brandgrove-booking-api.php:140
+msgid "BrandGrove did not answer as expected. Try again in a minute."
+msgstr ""
+
+#: includes/class-brandgrove-booking-api.php:169
+msgid "BrandGrove sent an unexpected answer. Please try connecting again."
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:90
+#: includes/class-brandgrove-booking-woocommerce.php:114
+msgid "Book now"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:111
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:112
+msgid "Tick \"Show BrandGrove Book now button\" on any product (Product data → General) to show a booking button on that product page."
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:114
+msgid "Button text"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:115
+msgid "Button opens"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:116
+msgid "Your BrandGrove booking page (new tab)"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:117
+msgid "A page on this site with the booking block:"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:122
+msgid "— Choose a page —"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:139
+msgid "Show BrandGrove Book now button"
+msgstr ""
+
+#: includes/class-brandgrove-booking-woocommerce.php:140
+msgid "Adds a booking button to this product page. Payments for bookings are not taken through WooCommerce."
+msgstr ""
+
+#: includes/functions.php:153
+msgid "BrandGrove Booking: this site is connected to BrandGrove, but there is no booking key yet. Press Refresh status under Settings → BrandGrove Booking."
+msgstr ""
+
+#: includes/functions.php:155
+msgid "BrandGrove Booking: the key in this shortcode or block does not look right. Connect your BrandGrove account under Settings → BrandGrove Booking, or correct the key."
+msgstr ""
+
+#: includes/functions.php:157
+msgid "BrandGrove Booking: connect your BrandGrove account under Settings → BrandGrove Booking."
+msgstr ""
+
+#: includes/functions.php:102
+msgid "Book an appointment"
+msgstr ""
+
+#: includes/functions.php:100
+msgid "The booking form didn't load."
+msgstr ""
+
+#: includes/functions.php:101
+msgid "Open the booking page"
+msgstr ""
+
+#: block/index.js:17
+msgid "Booking settings"
+msgstr ""
+
+#: block/index.js:19
+msgid "Embed key (optional)"
+msgstr ""
+
+#: block/index.js:20
+msgid "Leave empty to use your connected BrandGrove business."
+msgstr ""
+
+#: block/index.js:20
+msgid "Embed keys start with bgpk_ followed by 24 letters or numbers."
+msgstr ""
+
+#: block/index.js:25
+msgid "Starting height in pixels (optional)"
+msgstr ""
+
+#: block/index.js:32
+msgid "Visitors will see your booking form here on the published page."
+msgstr ""
+
+#: block/block.json
+msgctxt "block title"
+msgid "BrandGrove Booking"
+msgstr ""
+
+#: block/block.json
+msgctxt "block description"
+msgid "Let visitors book an appointment with your business."
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""
+
+#: block/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr ""
